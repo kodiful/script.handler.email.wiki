@@ -1,9 +1,8 @@
-## Kodiアドオン：LINE Notify ハンドラ
+## Kodiアドオン：電子メールクライアント
 
-LINE Notifyへメッセージを送信するためのKodiアドオンです。
-KodiアドオンからされたメッセージをLINEで受け取ることができます。
+Gmail、iCloudメール等のIMAP4メール受信、SMTPによるメール送信に対応します。
 
-RunPluginビルトイン関数を用いて、他のKodiアドオンからLINE Notify ハンドラを利用できます。
+RunPluginビルトイン関数を用いて、他のKodiアドオンから電子メールクライアントのメール送信機能が利用できます。
 他のKodiアドオンとの接続については[こちら](API仕様)をご覧ください。
 
 事前に[LINE Notifyのマイページ](https://notify-bot.line.me/my/)（LINE IDでのログインが必要）において、パーソナルアクセストークンを発行してください。
