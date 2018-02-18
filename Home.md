@@ -9,5 +9,5 @@ Gmail、iCloudメールについては、IMAP4、SMTPのサーバ設定は不要
 Gmail、iCloudメールのパスワードは、GoogleアカウントやApple IDとはそれぞれ異なる、アプリ利用のためのパスワードが必要です。
 以下のリンク先をご覧ください。
 
-* [Gmail（アプリパスワードでログイン）](https://support.google.com/mail/answer/185833?hl=ja)
-* [iCloudメール（App 用パスワードを使う）](https://support.apple.com/ja-jp/HT204397)
+* [Gmail](https://support.google.com/mail/answer/185833?hl=ja)
+* [iCloudメール](https://support.apple.com/ja-jp/HT204397)
