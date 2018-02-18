@@ -2,7 +2,7 @@ RunPluginビルトイン関数を用いて、他のKodiアドオンから電子�
 以下は、メッセージ“hello”を、“foo@bar.com”へ送信する簡単な実行例です。
 
 <pre>
-xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo@bar.com&message=hello)')
+xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=kodiful.com&message=hello)')
 </pre>
 
 ***
@@ -20,14 +20,16 @@ LINE Notifyハンドラは以下の引数を使用します。
 
 ***
 
-### トークン名、メッセージを変数に格納して送信する例
+### データを変数に格納して送信する例
 
 引数を辞書に格納しurllib.urlencodeした文字列を、RunPluginビルトインの引数として記述します。
 
 <pre>
-name = 'mytoken'
+subject = 'あいさつ'
 message = 'こんにちは'
-values = {'action':'send', 'name':name, 'message':message}
+to = 'foo@kodiful.com'
+cc = 'bar@kodiful.com'
+values = {'action':'send', 'subject':subject, 'message':message, 'to':to, 'cc':cc}
 postdata = urllib.urlencode(values)
-xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?%s)' % (postdata))
+xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?%s)' % (postdata))
 </pre>
