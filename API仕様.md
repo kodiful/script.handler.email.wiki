@@ -9,7 +9,12 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo
 
 ### API仕様
 
-電子メールクライアントの送信機能の引数は以下の通りです。
+電子メールクライアントのアドオンID、および送信機能の引数は以下の通りです。
+
+|アドオンID|
+|:---|
+|script.handler.email|
+
 
 |引数名|内容|その他|
 |:---|:---|:---|
