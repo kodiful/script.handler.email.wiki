@@ -23,7 +23,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo
 
 ### データを変数に格納して送信する例
 
-引数を辞書に格納してurllib.urlencodeした文字列を、RunPluginビルトインの引数として記述します。
+引数を辞書に格納してurllib.urlencodeした文字列を、RunPluginビルトイン関数の引数として記述します。
 
 <pre>
 subject = 'あいさつ'
