@@ -1,5 +1,5 @@
 RunPluginビルトイン関数を用いて、他のKodiアドオンから電子メールクライアントのメール送信機能を利用できます。
-以下は、メッセージ“hello”を、“foo@bar.com”へ送信する簡単な実行例です。
+以下は、メッセージ _hello_ を、_foo@bar.com_ へ送信する簡単な実行例です。
 
 <pre>
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=kodiful.com&message=hello)')
