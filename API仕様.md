@@ -9,7 +9,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo
 
 ### API仕様
 
-電子メールクライアントの送信機能は以下の引数を使用します。
+電子メールクライアントの送信機能の引数は以下の通りです。
 
 |引数名|内容|その他|
 |:---|:---|:---|
