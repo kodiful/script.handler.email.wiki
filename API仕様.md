@@ -12,17 +12,19 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo
 LINE Notifyハンドラは以下の引数を使用します。
 引数は省略できません。
 
-|引数名|内容|
-|:---|:---|
-|action|send（固定文字列）|
-|name|トークン名の文字列|
-|message|メッセージの文字列|
+|引数名|内容||
+|:---|:---|:---|
+|action|send（固定文字列）|省略不可|
+|to|送信先のメールアドレス|省略不可|
+|cc|同報先のメールアドレス||
+|subject|件名の文字列||
+|message|本文の文字列||
 
 ***
 
 ### データを変数に格納して送信する例
 
-引数を辞書に格納しurllib.urlencodeした文字列を、RunPluginビルトインの引数として記述します。
+引数を辞書に格納してurllib.urlencodeした文字列を、RunPluginビルトインの引数として記述します。
 
 <pre>
 subject = 'あいさつ'
