@@ -6,7 +6,7 @@ RunPluginビルトイン関数を用いて、他のKodiアドオンから電子�
 他のKodiアドオンとの接続については[こちら](API仕様)をご覧ください。
 
 Gmail、iCloudメールについては、IMAP4、SMTPのサーバ設定は不要、アカウント名、パスワードの設定のみです。
-Gmail、iCloudメールのパスワードは、GoogleアカウントやApple IDとはそれぞれ異なる、アプリ利用のためのパスワードが必要です。
+Gmail、iCloudメールを利用する場合は、GoogleアカウントやApple IDとは異なる、アプリ利用のための特別なパスワードが必要です。
 以下のリンク先をご覧ください。
 
 * [Gmail](https://support.google.com/mail/answer/185833?hl=ja)
