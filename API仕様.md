@@ -9,10 +9,9 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo
 
 ### API仕様
 
-LINE Notifyハンドラは以下の引数を使用します。
-引数は省略できません。
+電子メールクライアントの送信機能は以下の引数を使用します。
 
-|引数名|内容||
+|引数名|内容|その他|
 |:---|:---|:---|
 |action|send（固定文字列）|省略不可|
 |to|送信先のメールアドレス|省略不可|
