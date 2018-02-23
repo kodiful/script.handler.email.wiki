@@ -5,8 +5,6 @@ RunPluginビルトイン関数を用いて、他のKodiアドオンから電子�
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo@kodiful.com&message=hello)')
 </pre>
 
-***
-
 ### API仕様
 
 電子メールクライアントのアドオンID、および送信機能の引数は以下の通りです。
@@ -23,8 +21,6 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo
 |cc|同報先のメールアドレス||
 |subject|件名の文字列||
 |message|本文の文字列||
-
-***
 
 ### データを変数に格納して送信する例
 
