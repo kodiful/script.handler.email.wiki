@@ -17,12 +17,14 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.email/?action=send&to=foo
 |引数名|内容|その他|
 |:---|:---|:---|
 |action|send（固定文字列）|省略不可|
-|to|送信先のメールアドレス|省略不可|
-|cc|同報先のメールアドレス||
+|to|送信先のメールアドレス（※１）|省略不可|
+|cc|同報先のメールアドレス（※１）||
 |subject|件名の文字列||
 |message|本文の文字列||
 
-### データを変数に格納して送信する例
+（※１）複数ある場合はカンマ（,）で区切ってください。
+
+### データを変数に格納して実行する例
 
 引数を辞書に格納してurllib.urlencodeした文字列を、RunPluginビルトイン関数の引数として記述します。
 
