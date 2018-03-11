@@ -12,4 +12,9 @@ Gmail、iCloudメールを利用する場合は、GoogleアカウントやApple 
 * [Gmail](https://support.google.com/mail/answer/185833?hl=ja)
 * [iCloudメール](https://support.apple.com/ja-jp/HT204397)
 
+ドコモメールを利用する場合は、dアカウントのパスワード、もしくはIMAP専用パスワードが必要です。
+以下のリンク先をご覧ください。
+
+* [ドコモメール](https://www.nttdocomo.co.jp/service/docomo_mail/other/security/index.html)
+
 初回起動時に[アドオン設定画面](2.アドオン設定)が表示されますので、メールサービスを選択して、アカウント、パスワードを設定してください。
